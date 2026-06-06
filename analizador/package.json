@@ -1,0 +1,16 @@
+{
+  "name": "analizador-minijs",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Analizador léxico/sintáctico e intérprete de un subconjunto de JavaScript (ANTLR4 + JavaScript). Tema 39568_17.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["antlr4", "javascript", "analizador", "ssl", "utn"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "antlr4": "^4.13.2"
+  }
+}

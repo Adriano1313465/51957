@@ -1,0 +1,7 @@
+n = 1;
+fact = 1;
+do {
+  fact = fact * n;
+  n = n + 1;
+} while (4 - n);
+console.log(fact * (2 + 1));
