@@ -1,7 +1,7 @@
-# Analizador léxico, sintáctico e intérprete de un subconjunto de JavaScript
+Analizador léxico, sintáctico e intérprete de un subconjunto de JavaScript
 
-Este proyecto implementa un analizador léxico, sintáctico y semántico utilizando ANTLR4 y Node.js para un subconjunto reducido del lenguaje JavaScript (Tema 39568_17).
-
+proyecto implementar un analizador léxico, sintáctico y semántico utilizando ANTLR4 y Node.js para un subconjunto reducido del lenguaje JavaScript 
+Tema 39568_17
 ## Requisitos Previos
 
 - Node.js (versión 16 o superior).
